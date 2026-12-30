@@ -159,7 +159,7 @@ Yes. The CLI works standalone — you can run `agents-cli scaffold`, `eval`, `de
 **How can I extend `agents-cli` with other skills?**<br>
 `agents-cli` skills cover the agent-building lifecycle (scaffold, ADK code patterns, evals, deploy, publish, observability). For adjacent concerns, you could install another skill suite alongside. For example, [agent-skills](https://github.com/addyosmani/agent-skills) covers general software-engineering workflows (ideation, spec gates, planning, code review), and [google/skills](https://github.com/google/skills) covers Google Cloud foundations (BigQuery, Cloud Run, Firebase, GKE). [genai-factory](https://github.com/GoogleCloudPlatform/genai-factory) has Terraform blueprints for enterprise GenAI infrastructure and ships as an extension: `agents-cli extension add GoogleCloudPlatform/genai-factory`.
 
-## Feedback
+## Feedback Feitosa 
 
 We value your input — it helps us improve `agents-cli` for the community.
 
